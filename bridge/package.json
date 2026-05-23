@@ -1,0 +1,14 @@
+{
+  "name": "joffre-ai-os-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Local-only Hermes/Codex bridge for safe build automation",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "npm run build && node dist/server.js",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,23 +1,18 @@
 import './globals.css';
-import type { Viewport } from 'next';
+import type { Metadata, Viewport } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Joffre AI OS',
+  description: 'A voice, vision, and strategy interface for Joffre’s adaptive creative-tech intelligence system.',
+};
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
+  viewportFit: 'cover',
 };
 
-export const metadata = {
-  title: 'Joffre Trip Planner',
-  description: 'Track your trips and calculate your earnings',
-};
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>{children}</body>
